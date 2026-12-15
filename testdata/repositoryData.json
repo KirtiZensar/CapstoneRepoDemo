@@ -1,0 +1,10 @@
+{
+  "dedicatedRepository": {
+    "ownerConfigKey": "GITHUB_OWNER",
+    "organizationConfigKey": "GITHUB_ORG",
+    "nameConfigKey": "GITHUB_TEST_REPO_DEMO",
+    "description": "Description_aiqe-capstone-js-test-demo",
+    "defaultBranch": "main",
+    "visibility": "Public"
+  }
+}

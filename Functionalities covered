@@ -1,0 +1,37 @@
+UI Features
+
+Public repository search and navigation.
+Public GitHub user/profile validation.
+Repository name and owner verification.
+README, default branch, file listing, visibility, and description validation.
+Authenticated login and navigation.
+MFA/CAPTCHA/SSO detection.
+Issues, Pull Requests, and Actions navigation.
+Workflow-history validation.
+Logout verification.
+Negative repository search for nonexistent repositories.
+API Features
+
+Authenticated GitHub user details.
+Repository details retrieval.
+Authenticated repository listing.
+Private repository creation.
+Repository deletion and cleanup verification.
+Negative requests for invalid owners and repositories.
+HTTP status, JSON structure, owner, visibility, and default-branch validation.
+API/UI Integration
+
+Compare repository data from GitHub API with browser UI.
+Create a repository through API and validate it in the UI.
+Create a repository through UI and validate it through API.
+Cleanup temporary repositories created during tests.
+Automation Support
+
+Page Object Model under pages.
+GitHub API service abstraction under services.
+Configurable environment credentials.
+JSON test data and reusable utilities.
+Timestamp-based unique repository names.
+List and HTML reporting.
+Screenshots, videos, and traces for failures.
+Automatic test retries.

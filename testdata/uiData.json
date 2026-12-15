@@ -1,0 +1,15 @@
+{
+  "publicProfile": {
+    "username": "torvalds"
+  },
+  "repositorySearch": {
+    "query": "microsoft/playwright"
+  },
+  "publicRepository": {
+    "owner": "microsoft",
+    "name": "playwright"
+  },
+  "negativeRepositorySearch": {
+    "prefix": "repo-that-does-not-exist-ui-test-"
+  }
+}

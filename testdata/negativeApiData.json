@@ -1,0 +1,13 @@
+{
+  "invalidOwner": {
+    "ownerPrefix": "owner-that-does-not-exist-api-test-",
+    "repositoryPrefix": "repo-for-invalid-owner-",
+    "expectedStatus": 404,
+    "expectedMessage": "Not Found"
+  },
+  "invalidRepository": {
+    "repositoryPrefix": "repo-that-does-not-exist-api-test-",
+    "expectedStatus": 404,
+    "expectedMessage": "Not Found"
+  }
+}
